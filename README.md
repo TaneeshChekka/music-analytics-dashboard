@@ -33,7 +33,6 @@ This project builds an end-to-end ETL pipeline that uses the Last.fm API as its 
 - **Referential integrity:** fact rows are filtered to keys that exist in the dimension tables before loading, so foreign key constraints are never violated
 - **Loading:** new fact rows are appended to MySQL with `SQLAlchemy`
 - **Configuration:** the database password and API key are read from a `.env` file, so no credentials are stored in the code
-- **Automation:** [how it runs, for example: a single script runs every step end to end, scheduled with Task Scheduler or cron]
 - **Skills demonstrated:** API integration, ETL pipelines, pandas transformations, incremental dimension loading, error handling and retries, and secure credential handling.
 
 ---
