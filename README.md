@@ -7,7 +7,6 @@ DASHBOARD PICTURES: https://github.com/TaneeshChekka/music-analytics-dashboard/t
 ## TABLE OF CONTENTS
 - [Project Elements](#project-elements)
 - [In this repo](#in-this-repo)
-- [Running it](#running-it)
 - [Stack](#stack)
 
 ##
