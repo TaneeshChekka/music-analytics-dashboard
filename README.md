@@ -42,7 +42,7 @@ This project builds an end-to-end ETL pipeline that uses the Last.fm API as its 
 The warehouse is modelled as a **galaxy schema** (also called a fact constellation): multiple fact tables that share common dimension tables. Full details are in [`schema-description.md`](SQL/schema-description.md).
 
 **Galaxy Schema**
-![Galaxy Schema](SQL/galaxy-schema.png)
+![Galaxy Schema](https://github.com/TaneeshChekka/music-analytics-dashboard/blob/main/SQL/galaxy_schema.png)
 
 - **Dimension tables:** `dim_artists`, `dim_tracks`, `dim_dates`
 - **Fact tables:**
