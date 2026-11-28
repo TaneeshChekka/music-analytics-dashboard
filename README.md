@@ -46,9 +46,9 @@ The warehouse is modelled as a **galaxy schema** (also called a fact constellati
 
 - **Dimension tables:** `dim_artists`, `dim_tracks`, `dim_dates`
 - **Fact tables:**
-  - `fact_top_tracks`: playcount and listeners per track per day
-  - `fact_top_artists`: playcount and listeners per artist per day
-  - `fact_top_tags`: reach and taggings per tag per day
+  - `fact_top_tracks`: all-time playcount and listeners per track per day
+  - `fact_top_artists`: all-time playcount and listeners per artist per day
+  - `fact_top_tags`: all-time reach and taggings per tag per day
 - **Shared dimensions:** `dim_dates` is shared by all three fact tables, and `dim_artists` is shared by the track and artist facts, which allows analysis across them
 - **Constraints:** primary keys on every table, and foreign keys from each fact table to its dimensions
 - **Analytical views:** six SQL views act as the data source for Power BI, adding calculated fields such as an engagement ratio (playcount ÷ listeners, with divide-by-zero protection), month names, and null filtering
@@ -62,11 +62,9 @@ An interactive dashboard connects to the warehouse views and turns the chart sna
 
 - **Front-end tools:** Power BI
 - **Dashboard pages:**
-  - [page 1, for example: overview of top tracks and artists]
-  - [page 2, for example: genre and tag trends over time]
-  - [page 3, if any]
-- **Interactivity:** [slicers and filters, for example: date range, genre, artist]
-- **Modelling:** [relationships between views, and any DAX measures you wrote]
+  - Holistic Music Analytics
+  - Artist Specific Analytics
+  - Track Specific Analytics
 - **Skills demonstrated:** business intelligence reporting, data visualization, data modelling, and dashboard design.
 
 ## In this repo:
